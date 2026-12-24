@@ -149,10 +149,7 @@ A lightweight, terminal-based HTTP client built in Python — Postman for the co
 
 <div align="center">
   <a href="https://github.com/nvspavankalyanch">
-    <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=nvspavankalyanch&theme=gruvbox" alt="Profile details and contributions" />
-  </a>
-  <a href="https://github.com/nvspavankalyanch">
-    <img width="49%" src="https://streak-stats.demolab.com/?user=nvspavankalyanch&theme=gruvbox&hide_border=true" alt="GitHub streak" />
+    <img width="98%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=nvspavankalyanch&theme=gruvbox" alt="Profile details and contributions" />
   </a>
 </div>
 
@@ -162,6 +159,12 @@ A lightweight, terminal-based HTTP client built in Python — Postman for the co
   </a>
   <a href="https://github.com/nvspavankalyanch">
     <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=nvspavankalyanch&theme=gruvbox" alt="Top languages by commit" />
+  </a>
+</div>
+
+<div align="center">
+  <a href="https://github.com/nvspavankalyanch">
+    <img width="49%" src="https://streak-stats.demolab.com/?user=nvspavankalyanch&theme=gruvbox&hide_border=true" alt="GitHub streak" />
   </a>
 </div>
 
