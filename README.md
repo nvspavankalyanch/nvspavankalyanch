@@ -148,12 +148,21 @@ A lightweight, terminal-based HTTP client built in Python — Postman for the co
 ## 📊 GitHub Statistics
 
 <div align="center">
-  <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=nvspavankalyanch&show_icons=true&theme=gruvbox&hide_border=true&count_private=true" width="400px" />
-  <img src="https://streak-stats.demolab.com/?user=nvspavankalyanch&theme=gruvbox&hide_border=true" width="400px" />
+  <a href="https://github.com/nvspavankalyanch">
+    <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=nvspavankalyanch&theme=gruvbox" alt="Profile details and contributions" />
+  </a>
+  <a href="https://github.com/nvspavankalyanch">
+    <img width="49%" src="https://streak-stats.demolab.com/?user=nvspavankalyanch&theme=gruvbox&hide_border=true" alt="GitHub streak" />
+  </a>
 </div>
 
 <div align="center">
-  <img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=nvspavankalyanch&layout=compact&theme=gruvbox&hide_border=true" width="400px" />
+  <a href="https://github.com/nvspavankalyanch">
+    <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=nvspavankalyanch&theme=gruvbox" alt="Top languages by repo" />
+  </a>
+  <a href="https://github.com/nvspavankalyanch">
+    <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=nvspavankalyanch&theme=gruvbox" alt="Top languages by commit" />
+  </a>
 </div>
 
 ---
