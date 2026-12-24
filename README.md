@@ -164,7 +164,7 @@ A lightweight, terminal-based HTTP client built in Python — Postman for the co
 
 <div align="center">
   <a href="https://github.com/nvspavankalyanch">
-    <img width="49%" src="https://streak-stats.demolab.com/?user=nvspavankalyanch&theme=gruvbox&hide_border=true" alt="GitHub streak" />
+    <img width="98%" src="https://streak-stats.demolab.com/?user=nvspavankalyanch&theme=gruvbox&hide_border=true&card_width=700&card_height=200" alt="GitHub streak" />
   </a>
 </div>
 
